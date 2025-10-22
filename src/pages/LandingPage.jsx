@@ -1,21 +1,29 @@
 // LandingPage.jsx
-
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import React, { useEffect, useRef, useState } from "react";
+import ThreeDMarqueeDemoSecond from "../components/ThreeDMarqueeDemoSecond";
+import TimelineDemo from "@/components/TimelineDemo";
+import NavbarDemo from "@/components/NavBarDemo";
+import GoogleGeminiEffectDemo from "@/components/GoogleGeminiEffectDemo";
+import MacbookScrollDemo from "@/components/MacBookScrollDemo";
+import PeerConnect from "./PeerConnect";
+import EduResources from "./EduResources";
 
 // Note: No more CSS import or backgroundImageUrl constant needed here.
 
 const LandingPage = () => {
   return (
     // The section is back to its original centered layout
+    <div className="w-full h-full">
+    <NavbarDemo />
     <section className="w-full px-4 py-24 grid grid-cols-1 md:grid-cols-2 items-center gap-8 max-w-6xl mx-auto">
       <div>
         <span className="block mb-4 text-xs md:text-sm text-indigo-500 font-medium">
           Your Mental Wellness Companion
         </span>
         <h3 className="text-4xl md:text-6xl font-semibold">
-          A safe space to talk and grow
+          A Mind-Space to talk and grow
         </h3>
         <p className="text-base md:text-lg text-slate-700 my-4 md:my-6">
           Discover a new path to mental clarity with our AI companion, designed to listen and provide supportive guidance. Our platform offers a secure and non-judgmental space for you to explore your thoughts and feelings, available whenever you need it. Join us today and take the first step towards a healthier, happier you.
@@ -47,6 +55,13 @@ const LandingPage = () => {
       </div>
       <ShuffleGrid />
     </section>
+    <ThreeDMarqueeDemoSecond  />
+    <GoogleGeminiEffectDemo />
+    <MacbookScrollDemo />
+    <PeerConnect />
+    <TimelineDemo />
+    <EduResources />
+    </div>
   );
 };
 
@@ -72,67 +87,58 @@ const shuffle = (array) => {
 const squareData = [
   {
     id: 1,
-    src: "https://images.unsplash.com/photo-1547347298-4074fc3086f0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445910.png",
   },
   {
     id: 2,
-    src: "https://images.unsplash.com/photo-1510925758641-869d353cecc7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445773.png",
   },
   {
     id: 3,
-    src: "https://images.unsplash.com/photo-1629901925121-8a141c2a42f4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445809.png",
   },
   {
     id: 4,
-    src: "https://images.unsplash.com/photo-1580238053495-b9720401fd45?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445916.png",
   },
   {
     id: 5,
-    src: "https://images.unsplash.com/photo-1569074187119-c87815b476da?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1325&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445867.png",
   },
   {
     id: 6,
-    src: "https://images.unsplash.com/photo-1556817411-31ae72fa3ea0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445889.png",
   },
   {
     id: 7,
-    src: "https://images.unsplash.com/photo-1599586120429-48281b6f0ece?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80",
-  },
+src: "https://cdn-icons-png.flaticon.com/256/8445/8445829.png"  },
   {
     id: 8,
-    src: "https://plus.unsplash.com/premium_photo-1671436824833-91c0741e89c9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80",
-  },
+src: "https://cdn-icons-png.flaticon.com/256/8445/8445873.png"  },
   {
     id: 9,
-    src: "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80",
-  },
+ src: "https://cdn-icons-png.flaticon.com/256/8445/8445784.png"  },
   {
     id: 10,
-    src: "https://images.unsplash.com/photo-1610768764270-790fbec18178?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80",
-  },
+ src: "https://cdn-icons-png.flaticon.com/256/8445/8445882.png"  },
   {
     id: 11,
-    src: "https://images.unsplash.com/photo-1507034589631-9433cc6bc453?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=684&q=80",
-  },
+ src: "https://cdn-icons-png.flaticon.com/256/8445/8445930.png"  },
   {
     id: 12,
-    src: "https://images.unsplash.com/photo-1533107862482-0e6974b06ec4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=882&q=80",
-  },
+ src: "https://cdn-icons-png.flaticon.com/256/8445/8445829.png"  },
   {
     id: 13,
-    src: "https://images.unsplash.com/photo-1560089000-7433a4ebbd64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80",
-  },
+      src: "https://cdn-icons-png.flaticon.com/256/8445/8445922.png"},
   {
     id: 14,
-    src: "https://images.unsplash.com/photo-1517466787929-bc90951d0974?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=686&q=80",
-  },
+   src: "https://cdn-icons-png.flaticon.com/256/8445/8445849.png"  },
   {
     id: 15,
-    src: "https://images.unsplash.com/photo-1606244864456-8bee63fce472?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=681&q=80",
-  },
+     src : "https://cdn-icons-png.flaticon.com/256/8445/8445916.png"  },
   {
     id: 16,
-    src: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1820&q=80",
+    src: "https://cdn-icons-png.flaticon.com/256/8445/8445936.png",
   },
 ];
 

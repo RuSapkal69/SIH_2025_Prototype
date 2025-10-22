@@ -1,7 +1,6 @@
-"use client";
 import { ThreeDMarquee } from "@/components/ui/3d-marquee";
 
-export function ThreeDMarqueeDemoSecond() {
+export default function ThreeDMarqueeDemoSecond() {
   const images = [
     "https://assets.aceternity.com/cloudinary_bkp/3d-card.png",
     "https://assets.aceternity.com/animated-modal.png",
@@ -40,7 +39,7 @@ export function ThreeDMarqueeDemoSecond() {
       className="relative mx-auto my-10 flex h-screen w-full max-w-7xl flex-col items-center justify-center overflow-hidden rounded-3xl">
       <h2
         className="relative z-20 mx-auto max-w-4xl text-center text-2xl font-bold text-balance text-white md:text-4xl lg:text-6xl">
-        This is your life and it&apos;s ending one{" "}
+        This is your life and it&apos;s worth living every{" "}
         <span
           className="relative z-20 inline-block rounded-xl bg-blue-500/40 px-4 py-1 text-white underline decoration-sky-500 decoration-[6px] underline-offset-[16px] backdrop-blur-sm">
           moment
